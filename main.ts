@@ -31,6 +31,7 @@ const PYRAMID_GAIN_BPS: bigint[] = []; // no adds: adds only fattened retrace lo
 const TP1_GAIN_BPS = 1_500n; // sell half at +15%
 const TRAIL_ARM_GAIN_BPS = 1_000n; // trailing arms once peak >= +10%
 const TRAIL_BPS = 500n; // sell the rest 5% below peak
+// Once half the position is banked, the trail loosens so the remaining half can ride a longer run instead of being shaken out by a small dip.
 const TRAIL_AFTER_TP1_BPS = 800n; // 8% below peak after TP1: let runners ride
 const STOP_LOSS_BPS = -400n; // hard stop at -4%
 const MAX_HOLD_SLOTS = 1_500; // time stop
